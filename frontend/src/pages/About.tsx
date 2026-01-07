@@ -85,7 +85,7 @@ const About: React.FC = () => {
       {/* Hero Section */}
       <section className="page-hero">
         <div className="container">
-          <h1>About EnvFactory</h1>
+          <h1>About Bonus</h1>
           <p className="hero-subtitle">
             Leading envelope manufacturer with over 25 years of excellence in quality printing and production
           </p>
@@ -99,7 +99,7 @@ const About: React.FC = () => {
             <div className="story-text">
               <h2>Our Story</h2>
               <p>
-                Founded in 1995 as a small printing shop, EnvFactory has grown into a leading 
+                Founded in 1995 as a small printing shop, Bonus has grown into a leading 
                 envelope manufacturing company serving businesses across the region. What started 
                 with a single printing press and a commitment to quality has evolved into a 
                 state-of-the-art manufacturing facility producing over 500,000 envelopes monthly.

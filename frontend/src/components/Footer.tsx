@@ -44,7 +44,7 @@ const Footer: React.FC<FooterProps> = ({ openQuoteModal }) => {
               </p>
               <div className="footer-contacts">
                 <p>📞 +1 (555) 123-4567</p>
-                <p>✉️ info@envfactory.com</p>
+                <p>✉️ info@Bonus.com</p>
                 <p>📍 123 Industrial Zone, Manufacturing District</p>
               </div>
             </div>
@@ -108,7 +108,7 @@ const Footer: React.FC<FooterProps> = ({ openQuoteModal }) => {
       <div className="footer-bottom">
         <div className="container">
           <div className="footer-bottom-content">
-            <p>&copy; {currentYear} EnvFactory. All rights reserved.</p>
+            <p>&copy; {currentYear} Bonus. All rights reserved.</p>
             <div className="footer-legal">
               <Link to="#">Privacy Policy</Link>
               <Link to="#">Terms of Service</Link>

@@ -16,14 +16,14 @@ const Contact: React.FC = () => {
       type: 'Factory & HQ',
       address: '123 Industrial Zone, Manufacturing District, City, Country 12345',
       phone: '+1 (555) 123-4567',
-      email: 'factory@envfactory.com',
+      email: 'factory@Bonus.com',
       hours: 'Mon-Fri: 8:00 AM - 6:00 PM\nSat: 9:00 AM - 2:00 PM'
     },
     {
       type: 'Sales Office',
       address: '456 Business Ave, Downtown, City, Country 12345',
       phone: '+1 (555) 987-6543',
-      email: 'sales@envfactory.com',
+      email: 'sales@Bonus.com',
       hours: 'Mon-Fri: 9:00 AM - 5:00 PM'
     }
   ];
@@ -77,7 +77,7 @@ const Contact: React.FC = () => {
                   <div className="method-icon">✉️</div>
                   <div className="method-content">
                     <h3>Email</h3>
-                    <p>info@envfactory.com</p>
+                    <p>info@Bonus.com</p>
                     <small>Response within 24 hours</small>
                   </div>
                 </div>

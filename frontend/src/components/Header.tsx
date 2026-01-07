@@ -26,7 +26,7 @@ const Header: React.FC<HeaderProps> = ({ openQuoteModal }) => {
         <div className="header-content">
           <div className="logo">
             <Link to="/">
-              <h1>Env<span>Factory</span></h1>
+              <h1>B<span>onus</span></h1>
               <p>Premium Envelope Manufacturing</p>
             </Link>
           </div>
